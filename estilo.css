@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Alice", serif;
+}
+
+
+body {
+    background-image: url(./assets/fundo-de-vendas-de-viagens_23-2150350125.avif);
+    
+}
+
+
+.img-1 {
+    background: #fff;
+    min-height: 100vh;
+    padding: 0 5.6rem;
+    max-width: 1300px;
+    border-radius: 20px;
+    margin: 48px auto;
+}
+
+.sessão1 {
+    padding-top: 7rem;
+}
+
+
+.sessão1 h3 {
+    color: #E1624F;
+    line-height: 3rem;
+    font-size: 1.4rem;
+
+}
+
+.sessão1 h1 {
+    margin-bottom: 2rem;
+    color: #1E1E1E;
+    font-size: 2.7rem;
+
+}
+
+.sessão1 img {
+    margin-bottom: 1.5rem;
+
+}
+
+.sessão1 p {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 2rem;
+    line-height: 1.3rem;
+    color: #333333;
+}
+
+.linha {
+    border-bottom: 0.1rem solid rgb(167 167 167 / 64%);
+    margin-bottom: 8rem;
+}
+
+.sessão2 h3 {
+    color: #E1624F;
+    line-height: 2rem;
+    font-size: 1.4rem;
+}
+
+.sessão2 h1 {
+    padding-bottom: 1rem;
+    color: #1E1E1E;
+    font-size: 2.7rem;
+}
+
+.sessão2 p {
+    margin-bottom: 3rem;
+    font-size: 1.2rem;
+    line-height: 1.6rem;
+    color: #333333;
+}
+
+.Templo-Haedong-Yonggungsa .h3-1 {
+    margin-top: 2rem;
+    color: #1E1E1E;
+    line-height: 2.5rem;
+}
+
+.meuP {
+    margin-top: 0.4rem;
+    font-size: 1.2rem
+}
+
+.p-2 {
+    color: #1E1E1E;
+}
+
+.p-2 span {
+    color: #0C51A7;
+}
+
+.templo-card .h3-1 {
+    margin-top: 2rem;
+    color: #1E1E1E;
+}
+
+footer span {
+    color: #591B98;
+    font-weight: 600;
+}
+
+footer #familia {
+    color: #E5245E;
+}
+
+footer #orçamento {
+    color: #E95E10;
+}
+
+
+.linha-2 {
+    border-bottom: 0.1rem solid rgb(167 167 167 / 64%);
+}
+
+
+.footer-p {
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+
+.footer-2 {
+    text-align: center;
+    margin-top: 5rem;
+} 
+
+
+@media (max-width: 768px) {
+
+    /* 1. Ajuste do Container Principal */
+    .img-1 {
+        padding: 0 1.5rem; /* Reduz de 6rem para 1.5rem (aprox 24px) */
+        width: 100%;       /* Garante que ocupe a tela toda */
+    }
+
+    /* 2. Segurança para as Imagens */
+    /* Isso impede que a imagem seja maior que a tela e crie rolagem horizontal */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* 3. Ajuste de Fontes (Títulos estavam muito grandes) */
+    .sessão1 h1, 
+    .sessão2 h1 {
+        font-size: 2rem; /* Reduz de 2.7rem para 2rem */
+        line-height: 2.5rem;
+    }
+
+    .sessão1 h3, 
+    .sessão2 h3 {
+        font-size: 1.1rem;
+    }
+
+    /* 4. Ajuste de Espaçamentos Verticais */
+    .sessão1 {
+        padding-top: 3rem; /* Reduz o topo de 7rem para 3rem */
+    }
+
+    .linha {
+        margin-bottom: 4rem; /* Reduz aquele espaço gigante de 8rem pela metade */
+    }
+
+    /* 5. Ajuste do Texto */
+    .sessão1 p, 
+    .sessão2 p {
+        font-size: 1rem; /* Texto levemente menor para leitura mobile */
+        text-align: justify; /* Opcional: em mobile, justificado ou esquerda fica bom */
+    }
+    
+    /* 6. Ajuste do Footer */
+    .footer-p {
+        margin-top: 2rem; /* Reduz o espaço antes do texto final */
+    }
+
+   .footer-2 {
+     margin-left: 2.5rem
+   }
+
+
+
+}
